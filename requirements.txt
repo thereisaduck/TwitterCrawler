@@ -1,0 +1,8 @@
+﻿beautifulsoup4>=4.15
+flask>=3.1
+flask-cors>=6.0
+nodriver>=0.50
+requests>=2.34
+selenium>=4.46
+setuptools
+tqdm>=4.69
